@@ -1,0 +1,861 @@
+1. Given an array of integers and a target value, return the indices of the two numbers whose sum equals the target. Two Sum: Given [2,7,11,15], target=9. Return indices.
+
+2. Given an array, move all 0s to the end while maintaining the relative order of non-zero elements. 
+Input:  [0, 1, 0, 3, 12] 
+Output: [1, 3, 12, 0, 0]
+
+3. For every element in an array, find the first greater element on its right side. If no greater element exists, return -1. 
+Input ->[13,7,6,12] 
+Output -> [-1,12,12,-1] 
+
+4. You are given an Employee table containing employee details, including salary information. Write an SQL query to find the second highest distinct salary from the Employee table. Table Structure: 
+Employee -------- id name salary
+ Example Data: 
+id	name	salary 
+1	John	50000 
+2	Mike	70000 
+3	Tom	    60000 
+4	David	70000
+ select name,salary from employee order by salary desc limit 1 offset 1;
+ select max(salary) as SecondhighestSalary from employee where salary<(select max(salary) from employee);
+
+
+-----------------Formulas to implement (Write Program)------------------
+1. Area of square=side*side
+2. Area of triangle=1/2*base*height
+3. Area of circle=3.14*radius*radius
+4. Volume of sphere=4/3*3.14*radius*radius*radius
+5. Area of Rectangle = length * width
+6. Perimeter of Rectangle = 2 * (length + width)
+7. Simple Interest = (Principal * Rate * Time) / 100
+8. Celsius to Fahrenheit = (Celsius * 9/5) + 32
+9. Fahrenheit to Celsius = (Fahrenheit - 32) * 5/9
+10. Surface Area of Cube = 6 * side * side
+11. Volume of Cylinder = 3.14 * radius * radius * height
+12. Surface Area of Sphere = 4 * 3.14 * radius * radius
+13. Area of Trapezium = 1/2 * (a + b) * height
+14. BMI (Body Mass Index) = weight / (height * height)
+15. Area of Equilateral Triangle = (sqrt(3) / 4) * side^2
+16. Pythagoras Theorem (Hypotenuse) = sqrt(base^2 + height^2)
+17. Distance between two points = sqrt((x2-x1)^2 + (y2-y1)^2)
+18. Heron's Formula (Area of Triangle) = sqrt(s * (s-a) * (s-b) * (s-c)) where s = (a+b+c)/2
+19. Compound Interest (Total Amount) = Principal * (1 + Rate/100)^Time
+20. Area of Regular Hexagon = (3 * sqrt(3) / 2) * side^2
+
+-------------------- Conditional Statements --------------------
+1. Write a java program to accept two integers and check whether they are equal or not. 
+Test Data : 15 15
+Expected Output :
+Number1 and Number2 are equal
+ 
+
+2. Write a java program to check whether a given number is even or odd. 
+Test Data : 15
+Expected Output :
+15 is an odd integer
+ 
+
+3. Write a java program to check whether a given number is positive , negative or zero. 
+Test Data : 15
+Expected Output :
+15 is a positive number
+ 
+
+4. Write a java program to find whether a given year is a leap year or not. 
+Hint:Every year that is exactly divisible by four is a leap year, except for years that are exactly divisible by 100, but these centurial years are leap years if they are exactly divisible by 400. For example, the years 1700, 1800, and 1900 are not leap years, but the years 1600 and 2000 are. 
+https://en.wikipedia.org/wiki/Leap_year
+Test Data : 2016
+Expected Output :
+2016 is a leap year.
+ 
+
+5. Write a java program to read the age of a candidate and determine whether it is eligible for casting his/her own vote. 
+Test Data : 21
+Expected Output :
+Congratulation! You are eligible for casting your vote.
+ 
+
+6. Write a java program to read the value of an integer m and display the value of n is 1 when m is larger than 0, print n=0 when m is 0 and -1 when m is less than 0. 
+Test Data : -5
+Expected Output :
+The value of n = -1
+ 
+
+7. Write a java program to accept the height of a person in centimeter and categorize the person according to their height. 
+let Dwarf: Less than 150 cm
+Medium: 150 cm to 180 cm
+Tall: Greater than 180 cm
+Test Data : 135
+Expected Output :
+The person is Dwarf.
+ 
+
+8. Write a java program to find the largest of three numbers. 
+Test Data : 12 25 52
+Expected Output :
+1st Number = 12,        2nd Number = 25,        3rd Number = 52
+The 3rd Number is the greatest among three
+ 
+
+9. Write a java program to accept a coordinate point in a XY coordinate system and determine in which quadrant the coordinate point lies. 
+Test Data : 7 9
+Expected Output :
+The coordinate point (7,9) lies in the First quadrant.
+ 
+
+10. Write a java program to find the eligibility of admission for a professional course based on the following criteria: 
+Eligibility Criteria : Marks in Maths >=65 and Marks in Phy >=55 and Marks in Chem>=50 and Total in all three subject >=170 or Total in Maths and Physics >=140 
+-----------------------------------------------------------------------------
+Input the marks obtained in Physics :65 Input the marks obtained in Chemistry :51 Input the marks obtained in Mathematics :72 Total marks of Maths, Physics and Chemistry : 188 Total marks of Maths and Physics : 137 The candidate is not eligible.
+Expected Output :
+The candidate is not eligible for admission.
+ 
+
+11. Write a java program to calculate the root of a Quadratic Equation and find out that it is real,imaginary or complex. 
+Quadratic Equation is of the form ax^2 + bx + c = 0
+D=b^2-4ac
+If D>0 then roots are real and distinct
+If D=0 then roots are real and equal
+If D<0 then roots are imaginary
+to get the root of D use Math.sqrt(D)
+Test Data : 1 5 7
+Expected Output :
+Root are imaginary;
+No solution.
+ 
+
+12. Write a java program to read roll no and marks of three subjects and calculate the total, percentage and division. 
+Test Data :
+Input the Roll Number of the student :784
+Input the marks of Physics, Chemistry and Computer Application : 70 80 90
+Expected Output :
+Roll No : 784
+Marks in Physics : 70
+Marks in Chemistry : 80
+Marks in Computer Application : 90
+Total Marks = 240
+Percentage = 80.00
+Division = First
+ 
+
+13. Write a java program to read temperature in centigrade and display a suitable message according to temperature state below : 
+Temp < 0 then Freezing weather
+Temp 0-10 then Very Cold weather
+Temp 10-20 then Cold weather
+Temp 20-30 then Normal in Temp
+Temp 30-40 then Its Hot
+Temp >=40 then Its Very Hot
+Test Data :
+42
+Expected Output :
+Its very hot.
+ 
+
+14. Write a java program to check whether a triangle is Equilateral, Isosceles or Scalene. 
+Test Data :
+50 50 60
+Expected Output :
+This is an isosceles triangle.
+ 
+
+15. Write a java program to check whether a triangle can be formed by the given value for the angles. 
+Test Data :
+40 55 65
+Expected Output :
+The triangle is not valid.
+ 
+
+16. Write a java program to check whether a character is an alphabet, digit or special character. 
+Test Data :
+@
+Expected Output :
+This is a special character.
+ 
+
+17. Write a java program to check whether an alphabet is a vowel or consonant. 
+Test Data :
+k
+Expected Output :
+The alphabet is a consonant.
+ 
+
+18. Write a java program to calculate profit and loss on a transaction. 
+Test Data :
+500 700
+Expected Output :
+You can booked your profit amount : 200
+ 
+
+19. Write a program in java to calculate and print the Electricity bill of a given customer. 
+The customer id, customer name and unit consumed by the user should be taken from the keyboard
+and display the total amount to pay to the customer. The charge are as follow : 
+
+Unit	                                Charge/unit
+upto 199	                            @3.20
+200 and above but less than 400	        @5.50
+400 and above but less than 600	        @8.80
+600 and above	                        @9.00
+If bill exceeds Rs.1000 then a surcharge of 15% will be charged and the minimum bill should be of Rs. 200/-
+
+Test Data :
+1001
+800
+Expected Output :
+Customer ID NO :1001
+unit Consumed :800
+Amount Charges @Rs. 9.00 per unit : 7200.00
+Surchage Amount : 1080.00
+Net Amount Paid By the Customer : 8280.00
+
+ 
+
+20. Write a program in java to accept a grade and declare the equivalent description : 
+
+Grade	Description
+E	Excellent
+V	Very Good
+G	Good
+A	Average
+F	Fail
+Test Data :
+Input the grade :A
+Expected Output :
+You have chosen : Average
+ 
+
+21. Write a program in java to read any day number in integer and display day name of week in word . 
+Test Data :
+4
+Expected Output :
+Thursday
+ 
+
+22. Write a program in java to read any digit, display in the word(only till 10 digits). 
+Test Data :
+4
+Expected Output :
+Four
+ 
+
+23. Write a program in java to read any Month Number in integer and display Month name in the word. 
+Test Data :
+4
+Expected Output :
+April
+ 
+
+24. Write a program in java to read any Month Number in integer and display the number of days for this month. 
+Test Data :
+7
+Expected Output :
+Month have 31 days
+ 
+
+25. Write a program in java which is a Menu-Driven Program to compute the area of the various geometrical shape. 
+Test Data :
+*********** Menu ************
+1. Area of Circle
+2. Area of Square
+3. Area of Rectangle
+4. Area of Triangle
+5. Exit
+
+1
+Enter the radius of the circle :5
+Expected Output :
+The area is : 78.5
+ 
+
+26. Write a program in java which is a Menu-Driven Program to perform a simple calculation. 
+*********** Menu ************
+1. Addition
+2. Subtraction
+3. Multiplication
+4. Division
+5. Exit
+Test Data :
+Enter your choice : 1
+Enter the first number : 10
+Enter the second number : 2
+Expected Output :
+The Addition of 10 and 2 is: 12
+
+
+------------ Loops ------------------------
+1. Write a program in java to display the first 100 natural numbers.  
+Expected Output :
+1 2 3 4 5 6 7 8 9 10 . . .
+ 
+2. Write a java program to find the sum of first 10 natural numbers.  
+Expected Output :
+The first 10 natural number is :
+1 2 3 4 5 6 7 8 9 10
+The Sum is : 55
+ 
+3. Write a program in java to display n terms of natural number and their sum. 
+Test Data : 7
+Expected Output :
+The first 7 natural number is :
+1 2 3 4 5 6 7
+The Sum of Natural Number upto 7 terms : 28
+ 
+4. Write a program in java to read 10 numbers from keyboard and find their sum and average.  
+Test Data :
+Input the 10 numbers :
+Number-1 :2
+...
+Number-10 :2
+Expected Output :
+The sum of 10 no is : 55
+The Average is : 5.500000
+ 
+5. Write a program in java to display the cube of the number upto given an integer.  
+Test Data :
+Input number of terms : 5
+Expected Output :
+Number is : 1 and cube of the 1 is :1
+Number is : 2 and cube of the 2 is :8
+Number is : 3 and cube of the 3 is :27
+Number is : 4 and cube of the 4 is :64
+Number is : 5 and cube of the 5 is :125
+ 
+6. Write a program in java to display the multiplication table of a given integer.  
+Test Data :
+Input the number (Table to be calculated) : 15
+Expected Output :
+15 X 1 = 15
+...
+...
+15 X 10 = 150
+ 
+7. Write a program in java to display the multipliaction table vertically from 1 to 8.  
+Test Data :
+Input upto the table number starting from 1 : 8
+Expected Output :
+Multiplication table from 1 to 8
+1x1 = 1, 2x1 = 2, 3x1 = 3, 4x1 = 4, 5x1 = 5, 6x1 = 6, 7x1 = 7, 8x1 = 8
+...
+1x10 = 10, 2x10 = 20, 3x10 = 30, 4x10 = 40, 5x10 = 50, 6x10 = 60, 7x10 = 70, 8x10 = 80
+ 
+8. Write a program in java to display the n terms of odd natural number and their sum .  
+Test Data
+Input number of terms : 10
+Expected Output :
+The odd numbers are :1 3 5 7 9 11 13 15 17 19
+The Sum of odd Natural Number upto 10 terms : 100
+
+
+Good Questions of Loops Below:
+
+9. take a number from user and find factorial of that
+   let num=5  -> 5*4*3*2*1 = 120
+10. print fibonnaci series let n=10
+    0 1 1 2 3 5 8 13 21 34 
+11. check whether a no. is 3 digit armstrong or not i.e
+    153 = 1*1*1 + 5*5*5 + 3*3*3 => 153
+12. take a number from user and count how many digits are in that number eg.4589 -> 4
+13. take a number from user and count how many odd digits are in that number eg.45897 -> 3
+14. take a number from user and count how many even digits are in that number eg.4589 -> 2
+15. take a number from user and sum of the even digits in that number eg.4589 -> 12
+16. take a number from user and sum of the odd digits in that number eg.4589 -> 14
+17. take a ,n,d from user and print the A.P (arithematic progression)    
+    let a=10  n=6 d=3
+    a  a+d  a+2d a+3d a+4d  a+5d . .
+    10  13  16 19 22 25 Ans.
+18. take a number from user and check whether it is a prime number or not.
+19. Take a number from user and count it's length and the sum of odd and even numbers 
+present in that number then let these 2 results as first and second term
+and make fibonnaci series from them till n(the length of that number) term.
+    let num=321578        OddSum=16 evenSum=10  digitLen=6
+    16 10 26 36 62 98 Ans.
+20. reverse a number 1234 -> 4321
+21. check whether a no. is palindrome or not 
+    i.e 12321 -> after reverse -> 12321
+22. Write a java program to print all the perfect numbers from 1 to 1000 eg. 28 => 1+2+4+7+14 =28
+23. Write a java program to find the greatest common divisor of two numbers.
+24. Write a java program to find the least common multiple of two numbers.
+25. Find and print all the factors of a given number using a for loop.
+26. Calculate the sum of the factors of a given number using a for loop.
+27. Implement prime factorization of a number using a for loop Print prime factors with exponents.
+28. how to check whether a number is a strong number or not eg.
+    Input number is 145.
+    Let’s check it by using the logic of the Strong number.
+    The factorial of 1, 4 and 5 is 1, 24 and 120.
+    The sum of these factorials = 1 + 24 + 120 = 145
+
+
+------------ Nested Loops ------------------------
+
+
+1.
+********
+********
+********
+********
+********
+
+2.
+*
+**
+***
+****
+*****
+
+3.
+*****
+****
+***
+**
+* 
+
+4.
+1
+22
+333
+4444
+55555
+
+5.
+1
+12
+123
+1234
+12345
+
+6.
+54321
+4321
+321
+21
+1
+
+7.
+12345
+1234
+123
+12
+1
+
+8.
+A
+AB
+ABC
+ABCD
+ABCDE
+
+9.
+***********
+*         *
+*         *
+*         *
+*         *
+*         *
+*         *
+***********
+
+10.
+*****
+ ****
+  ***
+   **
+    *
+
+11.
+    *
+   **
+  ***
+ ****
+*****
+
+12.
+     *
+    * *
+   * * *
+  * * * *
+ * * * * * 
+
+12.1 
+    *
+   ***
+  *****
+ *******
+*********
+
+13.
+ * * * * *
+  * * * *
+   * * *
+    * *
+     *
+
+14.
+    1
+   121
+  12321
+ 1234321
+123454321
+
+15.
+       *
+      * * 
+     * * *
+    * * * *
+     * * * 
+    * * * *
+   * * * * *
+  * * * * * *
+   * * * * * 
+  * * * * * *
+ * * * * * * *
+* * * * * * * *
+    * * * *
+    * * * *
+    * * * *
+    * * * *
+
+16. 
+**********
+*        *
+* *    * *
+*  *  *  *
+*   *    *
+*  *  *  *
+* *    * *
+*        *
+**********
+
+17.
+
+*********************
+*********************
+***     ******     **
+***     ******     **
+*********************
+*********************
+*****          ******
+*****          ******
+*********************
+*********************
+
+------------ Arrays ------------------------
+1.take 10 no. from user and find maximum number.
+2.take 10 no. from user and find minimum number.
+3.take 10 no. from user and take a number to search from array and find the index of that number.(linear search)
+4.copy one array's elements to another array.
+5.copy one array's elements to another array in reverse order.
+6.Write a java program to find the common elements between two arrays of integers.  
+7.Write a java program to find the second largest element in an array.  
+8.Write a java program to test the equality of two arrays.  
+9. Write a java program to find the number of even and odd integers in a given array of integers.  
+10.Write a java program to get the difference between the largest and smallest values in an array of integers.
+
+
+------------ 2D Arrays ------------------------
+1.take 10 no. from user and find maximum number.
+2.take 10 no. from user and find minimum number.
+3.take 10 no. from user and take a number to search from array and find the index of that number.(linear search)
+4.copy one array's elements to another array.
+5.copy one array's elements to another array in reverse order.
+6.Write a java program to find the common elements between two arrays of integers.  
+7.Write a java program to find the second largest element in an array.  
+8.Write a java program to test the equality of two arrays.  
+9. Write a java program to find the number of even and odd integers in a given array of integers.  
+10.Write a java program to get the difference between the largest and smallest values in an array of integers.
+
+
+------------  Arrays,Strings 79 Extra Exercise(optional) ------------------------
+
+1. Write a java program to sort a numeric array and a string array.
+2. Write a java program to sum values of an array.
+4. Write a java program to calculate the average value of array elements.
+5. Write a java program to test if an array contains a specific value.
+6. Write a java program to find the index of an array element.
+7. Write a java program to remove a specific element from an array.
+8. Write a java program to copy an array by iterating the array.
+9. Write a java program to insert an element (specific position) into an array.
+10. Write a java program to find the maximum and minimum value of an array.
+11. Write a java program to reverse an array of integer values.
+12. Write a java program to find the duplicate values of an array of integer values.
+13. Write a java program to find the duplicate values of an array of string values.
+14. Write a java program to find the common elements between two arrays (string values).
+15. Write a java program to find the common elements between two arrays of integers.
+16. Write a java program to remove duplicate elements from an array.
+17. Write a java program to find the second largest element in an array.
+18. Write a java program to find the second smallest element in an array.
+19. Write a java program to add two matrices of the same size.
+20. Write a java program to convert an array to ArrayList.
+21. Write a java program to convert an ArrayList to an array.
+22. Write a java program to find all pairs of elements in an array whose sum is equal to a specified number.
+23. Write a java program to test the equality of two arrays.
+24. Write a java program to find a missing number in an array.
+25. Write a java program to find common elements from three sorted (in non-decreasing order) arrays.
+26. Write a java program to move all 0's to the end of an array. Maintain the relative order of the other (non-zero) array elements.
+27. Write a java program to find the number of even and odd integers in a given array of integers.
+28. Write a java program to get the difference between the largest and smallest values in an array of integers. The length of the array must be 1 and above.
+29. Write a java program to compute the average value of an array of integers except the largest and smallest values.
+30. Write a java program to check if an array of integers without 0 and -1.
+31. Write a java program to check if the sum of all the 10's in the array is exactly 30. Return false if the condition does not satisfy, otherwise true.
+32. Write a java program to check if an array of integers contains two specified elements 65 and 77.
+33. Write a java program to remove the duplicate elements of a given array and return the new length of the array.
+    Sample array: [20, 20, 30, 40, 50, 50, 50]
+    After removing the duplicate elements the program should return 4 as the new length of the array. 
+34. Write a java program to find the length of the longest consecutive elements sequence from a given unsorted array of integers.
+    Sample array: [49, 1, 3, 200, 2, 4, 70, 5]
+    The longest consecutive elements sequence is [1, 2, 3, 4, 5], therefore the program will return its length 5. 
+35. Write a java program to find the sum of the two elements of a given array which is equal to a given integer.
+    Sample array: [1,2,4,5,6]
+    Target value: 6. 
+36. Write a java program to find all the unique triplets such that sum of all the three elements [x, y, z (x ≤ y ≤ z)] equal to a specified number.
+    Sample array: [1, -2, 0, 5, -1, -4]
+    Target value: 2. 
+37. Write a java program to create an array of its anti-diagonals from a given square matrix. Example:
+    Input :
+    1 2
+    3 4
+    Output:
+    [
+        [1],
+        [2, 3],
+        [4]
+    ]
+
+
+38. Write a java program to get the majority element from a given array of integers containing duplicates.  Majority element: A majority element is an element that appears more than n/2 times where n is the size of the array.
+
+
+39. Write a java program to print all the LEADERS in the array.   Note: An element is leader if it is greater than all the elements to its right side.
+40. Write a java program to find the two elements from a given array of positive and negative numbers such that their sum is closest to zero.  
+41. Write a java program to find smallest and second smallest elements of a given array.  
+42. Write a java program to segregate all 0s on left side and all 1s on right side of a given array of 0s and 1s.  
+43. Write a java program to find all combination of four elements of a given array whose sum is equal to a given value.  
+44. Write a java program to count the number of possible triangles from a given unsorted array of positive integers.   Note: The triangle inequality states that the sum of the lengths of any two sides of a triangle must be greater than or equal to the length of the third side.
+45. Write a java program to cyclically rotate a given array clockwise by one.  
+46. Write a java program to check whether there is a pair with a specified sum of a given sorted and rotated array.  
+47. Write a java program to find the rotation count in a given rotated sorted array of integers.  
+48. Write a java program to arrange the elements of a given array of integers where all negative integers appear before all the positive integers.  
+49. Write a java program to arrange the elements of a given array of integers where all positive integers appear before all the negative integers.  
+50. Write a java program to sort an array of positive integers of a given array, in the sorted array the value of the first element should be maximum, second value should be minimum value, third should be second maximum, fourth second be second minimum and so on.  
+51. Write a java program to separate 0s on left side and 1s on right side of an array of 0s and 1s in random order.  
+52. Write a java program to separate even and odd numbers of a given array of integers. Put all even numbers first, and then odd numbers.  
+53. Write a java program to replace every element with the next greatest element (from right side) in a given array of integers. There is no element next to the last element, therefore replace it with -1. 
+54. Write a java program to check if a given array contains a subarray with 0 sum.  Example:
+    Input :
+    nums1= { 1, 2, -2, 3, 4, 5, 6 }
+    nums2 = { 1, 2, 3, 4, 5, 6 }
+    nums3 = { 1, 2, -3, 4, 5, 6 }
+    Output:
+    Does the said array contain a subarray with 0 sum: true
+    Does the said array contain a subarray with 0 sum: false
+    Does the said array contain a subarray with 0 sum: true
+55. Write a java program to print all sub-arrays with 0 sum present in a given array of integers.  Example:
+    Input :
+    nums1 = { 1, 3, -7, 3, 2, 3, 1, -3, -2, -2 }
+    nums2 = { 1, 2, -3, 4, 5, 6 }
+    nums3= { 1, 2, -2, 3, 4, 5, 6 }
+    Output:
+    Sub-arrays with 0 sum : [1, 3, -7, 3]
+    Sub-arrays with 0 sum : [3, -7, 3, 2, 3, 1, -3, -2]
+
+    Sub-arrays with 0 sum : [1, 2, -3]
+    Sub-arrays with 0 sum : [2, -2]
+56. Write a java program to sort a given binary array in linear times.   From Wikipedia,
+    Linear time: An algorithm is said to take linear time, or O(n) time, if its time complexity is O(n). Informally, this means that the running time increases at most linearly with the size of the input. More precisely, this means that there is a constant c such that the running time is at most cn for every input of size n. For example, a procedure that adds up all elements of a list requires time proportional to the length of the list, if the adding time is constant, or, at least, bounded by a constant.
+    Linear time is the best possible time complexity in situations where the algorithm has to sequentially read its entire input. Therefore, much research has been invested into discovering algorithms exhibiting linear time or, at least, nearly linear time. This research includes both software and hardware methods. There are several hardware technologies which exploit parallelism to provide this. An example is content-addressable memory. This concept of linear time is used in string matching algorithms such as the Boyer–Moore algorithm and Ukkonen's algorithm.
+    Example:
+    Input :
+    b_nums[] = { 0, 1, 1, 0, 1, 1, 0, 1, 0, 0 }
+    Output:
+    After sorting: [0, 0, 0, 0, 0, 1, 1, 1, 1, 1]
+
+
+57. Write a java program to check if a sub-array is formed by consecutive integers from a given array of integers.  Example:
+    Input :
+    nums = { 2, 5, 0, 2, 1, 4, 3, 6, 1, 0 }
+    Output:
+    The largest sub-array is [1, 7]
+    Elements of the sub-array: 5 0 2 1 4 3 6
+
+
+58. Given two sorted arrays A and B of size p and q, write a java program to merge elements of A with B by maintaining the sorted order i.e. fill A with first p smallest elements and fill B with remaining elements.  Example:
+Input :
+int[] A = { 1, 5, 6, 7, 8, 10 }
+int[] B = { 2, 4, 9 }
+Output:
+Sorted Arrays:
+A: [1, 2, 4, 5, 6, 7]
+B: [8, 9, 10]
+
+
+59. Write a java program to find maximum product of two integers in a given array of integers.  Example:
+Input :
+nums = { 2, 3, 5, 7, -7, 5, 8, -5 }
+Output:
+Pair is (7, 8), Maximum Product: 56
+
+
+60. Write a java program to shuffle a given array of integers.  Example:
+Input :
+nums = { 1, 2, 3, 4, 5, 6 }
+Output:
+Shuffle Array: [4, 2, 6, 5, 1, 3]
+
+
+61. Write a java program to rearrange a given array of unique elements such that every second element of the array is greater than its left and right elements.  Example:
+Input :
+nums= { 1, 2, 4, 9, 5, 3, 8, 7, 10, 12, 14 }
+Output:
+Array with every second element is greater than its left and right elements:
+[1, 4, 2, 9, 3, 8, 5, 10, 7, 14, 12]
+
+
+62. Write a java program to find the equilibrium indices from a given array of integers.  Example:
+Input :
+nums = {-7, 1, 5, 2, -4, 3, 0}
+Output:
+Equilibrium indices found at : 3
+Equilibrium indices found at : 6
+
+
+63. Write a java program to replace each element of the array with product of every other element in a given array of integers.  Example:
+Input :
+nums1 = { 1, 2, 3, 4, 5, 6, 7}
+nums2 = {0, 1, 2, 3, 4, 5, 6, 7}
+Output:
+Array with product of every other element:
+[5040, 2520, 1680, 1260, 1008, 840, 720]
+Array with product of every other element:
+[5040, 0, 0, 0, 0, 0, 0, 0]
+
+
+64. Write a java program to find Longest Bitonic Subarray in a given array.  A bitonic subarray is a subarray of a given array where elements are first sorted in increasing order, then in decreasing order. A strictly increasing or strictly decreasing subarray is also accepted as bitonic subarray.
+
+Example:
+Input :
+nums = { 4, 5, 9, 5, 6, 10, 11, 9, 6, 4, 5 }
+Output:
+The longest bitonic subarray is [3,9]
+Elements of the said sub-array: 5 6 10 11 9 6 4
+The length of longest bitonic subarray is 7
+
+
+65. Write a java program to find maximum difference between two elements in a given array of integers such that smaller element appears before larger element.  Example:
+Input :
+nums = { 2, 3, 1, 7, 9, 5, 11, 3, 5 }
+Output:
+The maximum difference between two elements of the said array elements
+10
+
+
+66. Write a java program to find contiguous subarray within a given array of integers which has the largest sum.  In computer science, the maximum sum subarray problem is the task of finding a contiguous subarray with the largest sum, within a given one-dimensional array A[1...n] of numbers. Formally, the task is to find indices and with, such that the sum is as large as possible.
+
+Example:
+Input :
+int[] A = {1, 2, -3, -4, 0, 6, 7, 8, 9}
+Output:
+The largest sum of contiguous sub-array: 30
+
+
+67. Write a java program to find subarray which has the largest sum in a given circular array of integers.  Example:
+Input :
+nums1 = { 2, 1, -5, 4, -3, 1, -3, 4, -1 }
+nums2 = { 1, -2, 3, 0, 7, 8, 1, 2, -3 }
+Output:
+The sum of subarray with the largest sum is 6
+The sum of subarray with the largest sum is 21
+
+
+68. Write a java program to create all possible permutations of a given array of distinct integers.  Example:
+Input :
+nums1 = {1, 2, 3, 4}
+nums2 = {1, 2, 3}
+Output:
+Possible permutations of the said array:
+[1, 2, 3, 4]
+[1, 2, 4, 3]
+....
+[4, 1, 3, 2]
+[4, 1, 2, 3]
+Possible permutations of the said array:
+[1, 2, 3]
+[1, 3, 2]
+...
+[3, 2, 1]
+[3, 1, 2]
+
+
+69. Write a java program to find minimum subarray sum of specified size in a given array of integers.  Example:
+Input :
+nums = { 1, 2, 3, 4, 5, 6, 7, 8, 9,10}
+Output:
+Sub-array size: 4
+Sub-array from 0 to 3 and sum is: 10
+
+
+70. Write a java program to find the smallest length of a contiguous subarray of which the sum is greater than or equal to specified value. Return 0 instead.  Example:
+Input :
+nums = {1, 2, 3, 4, 6}
+Output:
+Minimum length of a contiguous subarray of which the sum is 8, 2
+
+
+71. Write a java program to form the largest number from a given list of non negative integers.  Example:
+Input :
+nums = {1, 2, 3, 0, 4, 6}
+Output:
+Largest number using the said array numbers: 643210
+
+
+72. Write a java program to find and print one continuous subarray (from a given array of integers) that if you only sort the said subarray in ascending order then the entire array will be sorted in ascending order.  Example:
+Input :
+nums1 = {1, 2, 3, 0, 4, 6}
+nums2 = { 1, 3, 2, 7, 5, 6, 4, 8}
+Output:
+Continuous subarray:
+1 2 3 0
+Continuous subarray:
+3 2 7 5 6 4
+
+
+73. Write a java program to sort a given array of distinct integers where all its numbers are sorted except two numbers.  Example:
+Input :
+nums1 = { 3, 5, 6, 9, 8, 7 }
+nums2 = { 5, 0, 1, 2, 3, 4, -2 }
+Output:
+After sorting new array becomes: [3, 5, 6, 7, 8, 9]
+After sorting new array becomes: [-2, 0, 1, 2, 3, 4, 5]
+
+
+74. Write a java program to find all triplets equal to a given sum in a unsorted array of integers.  Example:
+Input :
+nums = { 1, 6, 3, 0, 8, 4, 1, 7 }
+Output:
+Triplets of sum 7
+(0 1 6)
+(0 3 4)
+
+
+75. Write a java program to calculate the largest gap between sorted elements of an array of integers.  Example:
+Original array: [23, -2, 45, 38, 12, 4, 6]
+Largest gap between sorted elements of the said array: 15
+
+
+76. Write a java program to determine whether numbers in an array can be rearranged so that each number appears exactly once in a consecutive list of numbers. Return true otherwise false.  Example:
+Original array: [1, 2, 5, 0, 4, 3, 6]
+Check consecutive numbers in the said array!true
+
+
+77. Write a java program that checks whether an array of integers alternates between positive and negative values.  Example:
+Original array: [1, -2, 5, -4, 3, -6]
+Check the said array of integers alternates between positive and negative values!true
+
+
+78. Write a java program that checks an array is negative dominant or not. If the array is negative dominant return true otherwise false.  Example:
+Original array of numbers:
+[1, -2, -5, -4, 3, -6]
+Check Negative Dominance in the said array!true
+
+
+79. Write a java program that returns the missing letter from an array of increasing letters (upper or lower). Assume there will always be one letter missing in the array.  Example:
+Original array of elements:
+[p, r, s, t]
+Missing letter in the said array: q
