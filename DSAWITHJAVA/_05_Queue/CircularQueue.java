@@ -71,8 +71,8 @@ public class CircularQueue {
                 // Queue is FIFO
                 Queue Line=new Queue(5);
                 Line.poll();
-                Line.offer("Aman");
-                Line.offer("Aman");
+                Line.offer("Raveena");
+                Line.offer("Raveena");
 
                 Line.offer("Swastik");
 

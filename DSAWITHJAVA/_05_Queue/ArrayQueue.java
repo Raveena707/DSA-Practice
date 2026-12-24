@@ -71,7 +71,7 @@ public class ArrayQueue {
                 // Queue is FIFO
                 Queue Line=new Queue(5);
                 Line.poll();
-                Line.offer("Aman");
+                Line.offer("Raveena");
                 Line.offer("Prakhar");
 
                 Line.offer("Swastik");
